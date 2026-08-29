@@ -1,0 +1,368 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      #2b2255 0%,
+      #15132e 42%,
+      #090914 100%
+    );
+
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: min(100%, 700px);
+  padding: 55px 25px 80px;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid rgba(255,255,255,0.12);
+
+  color: #c9c5db;
+
+  font-size: 14px;
+
+  backdrop-filter: blur(15px);
+}
+
+.badge span {
+  font-size: 20px;
+}
+
+h1 {
+  margin: 28px 0 18px;
+
+  font-size: clamp(45px, 9vw, 68px);
+
+  letter-spacing: -2px;
+
+  font-weight: 800;
+}
+
+.subtitle {
+  max-width: 600px;
+
+  margin: auto;
+
+  color: #aaa6c2;
+
+  font-size: 18px;
+
+  line-height: 1.55;
+}
+
+/* TABS */
+
+.input-tabs {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  padding: 5px;
+
+  margin-bottom: 40px;
+
+  border-radius: 999px;
+
+  background: rgba(255,255,255,0.06);
+
+  border: 1px solid rgba(255,255,255,0.12);
+
+  backdrop-filter: blur(20px);
+}
+
+.tab {
+  border: none;
+
+  border-radius: 999px;
+
+  padding: 14px;
+
+  background: transparent;
+
+  color: #c2bfd2;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.tab.active {
+  background: white;
+  color: #171522;
+}
+
+/* RECORDER */
+
+.recorder-card {
+  padding: 45px 35px 50px;
+
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.035);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,0.25);
+
+  text-align: center;
+}
+
+/* REAL WAVEFORM */
+
+#waveform {
+  width: 100%;
+  height: 205px;
+
+  display: block;
+
+  border-radius: 20px;
+
+  background: #0c0c16;
+
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.record-status {
+  margin: 30px 0;
+
+  color: #77748d;
+
+  font-size: 18px;
+}
+
+.record-button {
+  width: 145px;
+  height: 145px;
+
+  border-radius: 50%;
+
+  border: none;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ff4058,
+      #ed1838
+    );
+
+  color: white;
+
+  font-size: 48px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 0 0 10px rgba(255,50,75,0.05),
+    0 15px 45px rgba(255,35,65,0.35);
+
+  transition: 0.2s;
+}
+
+.record-button:hover {
+  transform: scale(1.05);
+}
+
+.record-button:active {
+  transform: scale(0.96);
+}
+
+.record-text {
+  margin-top: 20px;
+
+  color: #c9c5d5;
+
+  font-size: 18px;
+}
+
+.stop-button {
+  margin-top: 15px;
+
+  padding: 9px 20px;
+
+  border-radius: 999px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  background: rgba(255,255,255,0.05);
+
+  color: #aaa6ba;
+
+  cursor: pointer;
+}
+
+.stop-button:disabled {
+  opacity: 0.3;
+}
+
+/* NOTE */
+
+.pitch-card {
+  margin-top: 25px;
+
+  padding: 40px;
+
+  border-radius: 28px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(115,90,255,0.15),
+      rgba(255,255,255,0.035)
+    );
+
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.small-title {
+  color: #817d98;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  font-weight: 700;
+}
+
+#note {
+  margin: 12px 0;
+
+  font-size: 90px;
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  text-shadow:
+    0 0 35px rgba(130,110,255,0.4);
+}
+
+#frequency {
+  font-size: 25px;
+
+  color: #aaa6c2;
+}
+
+/* HISTORY */
+
+.history-card {
+  margin-top: 25px;
+
+  padding: 28px;
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,0.035);
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+#history {
+  margin-top: 15px;
+
+  color: #c6baff;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  overflow-x: auto;
+
+  white-space: nowrap;
+}
+
+/* LISTENING ANIMATION */
+
+.listening .record-button {
+  animation: pulse 1.3s infinite;
+}
+
+@keyframes pulse {
+
+  0% {
+    box-shadow:
+      0 0 0 0 rgba(255,40,70,0.45);
+  }
+
+  70% {
+    box-shadow:
+      0 0 0 25px rgba(255,40,70,0);
+  }
+
+  100% {
+    box-shadow:
+      0 0 0 0 rgba(255,40,70,0);
+  }
+
+}
+
+/* PHONE */
+
+@media (max-width: 600px) {
+
+  .app {
+    padding: 35px 16px 60px;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .recorder-card {
+    padding: 30px 18px 40px;
+  }
+
+  #waveform {
+    height: 170px;
+  }
+
+  .record-button {
+    width: 125px;
+    height: 125px;
+  }
+
+  #note {
+    font-size: 75px;
+  }
+}

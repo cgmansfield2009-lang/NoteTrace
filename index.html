@@ -1,0 +1,84 @@
+<div class="app">
+
+  <header>
+    <div class="badge">
+      <span>〽</span>
+      REAL-TIME PITCH DETECTION
+    </div>
+
+    <h1>Note Listener</h1>
+
+    <p class="subtitle">
+      Listen to a sound or song and detect the notes
+      and frequencies as they play.
+    </p>
+  </header>
+
+  <div class="input-tabs">
+
+    <button class="tab active">
+      🎙
+      <span>Record</span>
+    </button>
+
+    <button class="tab">
+      ↑
+      <span>Upload</span>
+    </button>
+
+    <button class="tab">
+      ⌕
+      <span>Search</span>
+    </button>
+
+  </div>
+
+  <section class="recorder-card">
+
+    <canvas id="waveform"></canvas>
+
+    <div class="record-status" id="status">
+      Ready
+    </div>
+
+    <button class="record-button" id="startButton">
+      🎙
+    </button>
+
+    <div class="record-text">
+      Tap to record
+    </div>
+
+    <button class="stop-button" id="stopButton" disabled>
+      Stop
+    </button>
+
+  </section>
+
+  <section class="pitch-card">
+
+    <div class="small-title">
+      CURRENT NOTE
+    </div>
+
+    <div id="note">--</div>
+
+    <div id="frequency">
+      -- Hz
+    </div>
+
+  </section>
+
+  <section class="history-card">
+
+    <div class="small-title">
+      RECENT NOTES
+    </div>
+
+    <div id="history">
+      --
+    </div>
+
+  </section>
+
+</div>
